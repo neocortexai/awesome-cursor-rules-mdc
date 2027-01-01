@@ -19,6 +19,7 @@ If a project publishes its own agent skills, use those first. Most are maintaine
 - **Auth, payments, testing and other:** [Auth0](https://github.com/auth0/agent-skills), [Clerk](https://github.com/clerk/skills), [Stripe](https://github.com/stripe/ai), [Cypress](https://github.com/cypress-io/ai-toolkit), [Playwright](https://github.com/microsoft/playwright-cli), [Unity](https://github.com/Unity-Technologies/skills), [Hardhat](https://github.com/NomicFoundation/hardhat), [Solidity (OpenZeppelin)](https://github.com/OpenZeppelin/openzeppelin-skills)
 
 Some of these skills live inside a larger repository, so check its README for install steps. Links last checked in December 2026.
+- [JSON Viewer & Formatter](https://neocortexai.in/json-viewer) - Fast, privacy-first JSON viewer, formatter, pretty printer, and editor for Chrome.
 
 ## Our Skills
 
